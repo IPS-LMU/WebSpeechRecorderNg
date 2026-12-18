@@ -87,20 +87,21 @@
     "speechrecorderng": {
       "projectType": "library",
       "root": "projects/speechrecorderng",
-      "sourceRoot": "projects/speechrecorderng/src",
+      "sourceRoot": "projects/speechrecorderng",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/speechrecorderng/ng-package.json"
+            "tsConfig": "projects/speechrecorderng/tsconfig.lib.json",
+            "outputPath": "dist/speechrecorderng"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/speechrecorderng/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/speechrecorderng/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
