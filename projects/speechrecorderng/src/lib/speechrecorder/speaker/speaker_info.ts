@@ -2,7 +2,6 @@ import {ChangeDetectorRef, Component, inject, Input, ChangeDetectionStrategy} fr
 import {Speaker} from "./speaker";
 import {SpeakerService} from "./speaker.service";
 import {SprBundleService} from "../../i18n/spr.bundle.service";
-import {error} from "ng-packagr/src/lib/utils/log";
 
 @Component({
     selector: 'spr-speakerinfo',
